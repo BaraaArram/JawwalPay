@@ -1,0 +1,14 @@
+{
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/api/auth/[...nextauth]/route": "/api/auth/[...nextauth]",
+  "/api/suggestions/route": "/api/suggestions",
+  "/api/wallets/check/route": "/api/wallets/check",
+  "/api/wallets/register/route": "/api/wallets/register",
+  "/api/wallets/registrations/route": "/api/wallets/registrations",
+  "/check-wallet/page": "/check-wallet",
+  "/login/page": "/login",
+  "/page": "/",
+  "/register/page": "/register",
+  "/registrations/page": "/registrations"
+}

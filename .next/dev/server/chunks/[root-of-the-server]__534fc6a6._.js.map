@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 46, "column": 0}, "map": {"version":3,"sources":["file:///C:/Projects/Wallets/lib/data.ts"],"sourcesContent":["export const wallets = [\r\n  { id: \"101\", userId: \"101\", fullName: \"Ahmed Ali\", date: \"2023-01-01\", status: \"Active\", type: \"Personal\", balance: 100 },\r\n  { id: \"102\", userId: \"102\", fullName: \"Sara Smith\", date: \"2023-01-02\", status: \"Pending\", type: \"Business\", balance: 5000 },\r\n];"],"names":[],"mappings":";;;;AAAO,MAAM,UAAU;IACrB;QAAE,IAAI;QAAO,QAAQ;QAAO,UAAU;QAAa,MAAM;QAAc,QAAQ;QAAU,MAAM;QAAY,SAAS;IAAI;IACxH;QAAE,IAAI;QAAO,QAAQ;QAAO,UAAU;QAAc,MAAM;QAAc,QAAQ;QAAW,MAAM;QAAY,SAAS;IAAK;CAC5H"}},
+    {"offset": {"line": 74, "column": 0}, "map": {"version":3,"sources":["file:///C:/Projects/Wallets/app/api/wallets/registrations/route.ts"],"sourcesContent":["import { NextResponse } from \"next/server\";\r\nimport { wallets } from \"@/lib/data\";\r\n\r\nexport async function GET(request: Request) {\r\n  return NextResponse.json(wallets);\r\n}"],"names":[],"mappings":";;;;AAAA;AACA;;;AAEO,eAAe,IAAI,OAAgB;IACxC,OAAO,gJAAY,CAAC,IAAI,CAAC,wHAAO;AAClC"}}]
+}

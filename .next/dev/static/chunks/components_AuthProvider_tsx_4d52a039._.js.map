@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 4, "column": 0}, "map": {"version":3,"sources":["file:///C:/Projects/Wallets/components/AuthProvider.tsx"],"sourcesContent":["\"use client\";\r\n\r\nimport { SessionProvider } from \"next-auth/react\";\r\n\r\nexport default function AuthProvider({\r\n  children,\r\n}: {\r\n  children: React.ReactNode;\r\n}) {\r\n  return <SessionProvider>{children}</SessionProvider>;\r\n}"],"names":[],"mappings":";;;;;AAEA;AAFA;;;AAIe,SAAS,aAAa,EACnC,QAAQ,EAGT;IACC,qBAAO,6LAAC,oKAAe;kBAAE;;;;;;AAC3B;KANwB"}}]
+}

@@ -1,0 +1,11 @@
+{
+  "/_not-found/page": "app/_not-found/page.js",
+  "/api/auth/[...nextauth]/route": "app/api/auth/[...nextauth]/route.js",
+  "/api/suggestions/route": "app/api/suggestions/route.js",
+  "/api/wallets/register/route": "app/api/wallets/register/route.js",
+  "/api/wallets/registrations/route": "app/api/wallets/registrations/route.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js",
+  "/register/page": "app/register/page.js",
+  "/registrations/page": "app/registrations/page.js"
+}
